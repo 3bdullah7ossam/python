@@ -51,7 +51,7 @@ class ModernAffineApp(ctk.CTk):
             fg_color=("#111827", "#0d1322"), 
             corner_radius=20, 
             border_width=1, 
-            border_color="#1f293d"
+            border_color="#294681"
         )
         self.main_frame.grid(row=0, column=0, sticky="nsew", padx=20, pady=20)
 
